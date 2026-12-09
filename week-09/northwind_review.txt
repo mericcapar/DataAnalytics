@@ -1,0 +1,17 @@
+Northwind Review – Exercise 2.A
+
+- Each table holds one type of thing: Orders = one order, Order Details = one product in an order, Customers, Products, Employees, etc.
+
+- Primary keys are the ID columns. Order Details uses OrderID + ProductID together.
+
+- Foreign keys connect the tables: Orders links to Customers, Employees and Shippers; Order Details links to Orders and Products; Products links to Categories and Suppliers.
+
+- Keep: all keys, names, dates, prices, quantities, discount, and city/region/country.
+
+- Remove: long descriptions, pictures, street addresses, phone/fax and contact names.
+
+- Rename: add spaces and context, e.g. CompanyName -> Customer, Country -> Customer Country.
+
+- Data types: IDs as whole numbers or text, prices as currency, dates as date, discount as percentage.
+
+- Main calculation: Revenue = UnitPrice x Quantity x (1 - Discount).
