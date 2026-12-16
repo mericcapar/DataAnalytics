@@ -1,2 +1,7 @@
 .DS_Store
 __MACOSX/
+
+*.rpt|n*.rpt.zip
+
+*.rpt
+*.rpt.zip
